@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "861098962662",
+    "project_id": "auraaulia-5b296",
+    "storage_bucket": "auraaulia-5b296.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861098962662:android:7af44ba46d4dd40a141527",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKeCDsiOStGBKZW42ZPH48L4UbYf-XZdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861098962662:android:6b61d3155b698450141527",
+        "android_client_info": {
+          "package_name": "com.example.arindiany_uas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKeCDsiOStGBKZW42ZPH48L4UbYf-XZdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861098962662:android:24aa27f333b40f34141527",
+        "android_client_info": {
+          "package_name": "com.example.aura_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKeCDsiOStGBKZW42ZPH48L4UbYf-XZdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
